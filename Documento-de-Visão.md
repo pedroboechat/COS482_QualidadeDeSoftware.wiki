@@ -1,6 +1,4 @@
-# **\<ACPP\> -**
-
-# **Automatização do Controle de Processos de Perícia**
+# \<ACPP\> Automatização do Controle de Processos de Perícia**
 
 # **Documento de Visão**
 
@@ -35,47 +33,7 @@
  |
  |
 
-**Índice**
-
-**1**** INTRODUÇÃO **** 4**
-
-**1.1**** Objetivo **** 4**
-
-**1.2**** Escopo **** 4**
-
-**1.3**** Fora do Escopo **** 4**
-
-**1.4**** Definições, Acrônimos, e Abreviações **** 4**
-
-**1.5**** Referências **** 4**
-
-**2**** CONTEXTO DO NEGÓCIO **** 4**
-
-**2.1**** Relato do Problema **** 4**
-
-**2.2**** Processo de Negócio **** 4**
-
-**2.3**** Riscos Identificados **** 5**
-
-**3**** STAKEHOLDERS DO PROJETO **** 5**
-
-**3.1**** Papéis e Responsabilidades **** 5**
-
-**3.2**** Relação dos Stakeholders **** 5**
-
-**4**** CARACTERÍSTICAS DO PRODUTO **** 6**
-
-**5**** RESTRIÇÕES **** 6**
-
-**5.1**** Linguagens de Programação **** 6**
-
-**5.2**** Padrões de Desenvolvimento **** 7**
-
-**5.3**** Requisitos Não Funcionais **** 7**
-
 - **INTRODUÇÃO**
-
-_Segue abaixo um artefato importante que foi gerado em conversa com o Cliente do sistema_
 
 - **Objetivo**
 
