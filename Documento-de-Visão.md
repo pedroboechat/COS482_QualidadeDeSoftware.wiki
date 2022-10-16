@@ -1,4 +1,4 @@
-# \<ACPP\> Automatização do Controle de Processos de Perícia**
+# \<ACPP\> Automatização do Controle de Processos de Perícia
 
 # **Documento de Visão**
 
@@ -7,31 +7,6 @@
 | **Data** | **Versão** | **Descrição** | **Autor** |
 | --- | --- | --- | --- |
 | 15/10/2022 | 1 | Criação da Primeira Versão do Doc. | Thiago Guimarães |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
 
 - **INTRODUÇÃO**
 
@@ -77,56 +52,6 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 | **Descrição do Risco** | **Possível Solução** | **Probabilidade** | **Impacto** |
 | --- | --- | --- | --- |
 | Não adesão por parte dos envolvidos no processo de negócio | Melhoria de Interface e estímulo maior para a utilização do software | média | médio |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
-|
- |
- |
- |
- |
 
 - **STAKEHOLDERS DO PROJETO**
 - **Papéis e Responsabilidades**
@@ -137,33 +62,15 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 | Product Owner | - Definir o escopo do sistema;- Representar o cliente no desenvolvimento do projeto- Gerencia o Backlog do Produto e priorização- Participar em conjunto com o time ágil para definição sprint a sprint do que será feito |
 | Time Ágil | - Especificar requerimentos do sistema- Especificar protótipos de tela do sistema- Implementar os requisitos e protótipos de tela do sistema |
 | Scrum Master | - Guiar o time ágil- Remover impedimentos ao longo do processo de Desenvolvimento- Fornecer Status ao Longo do processo de desenvolvimento sobre o projeto |
-|
- |
- |
-|
- |
- |
 
 - **Relação dos Stakeholders**
 
-|
- |
- |
 | --- | --- |
 | **Nome do Profissional** | **Papel** |
 | Pedro Boechat | Scrum Master; Time Ágil |
 | Thiago Guimarães | Product Owner; Time Ágil |
 | Guilherme Bergman | Time Ágil |
 | Priscilla Mendonça (externo a UFRJ) | Cliente |
-|
- |
- |
-|
- |
- |
-|
- |
- |
 
 - **CARACTERÍSTICAS DO PRODUTO**
 
