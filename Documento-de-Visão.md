@@ -63,8 +63,8 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 
 ### **Relação dos Stakeholders**
 
-| --- | --- |
 | **Nome do Profissional** | **Papel** |
+| --- | --- |
 | Pedro Boechat | Scrum Master; Time Ágil |
 | Thiago Guimarães | Product Owner; Time Ágil |
 | Guilherme Bergman | Time Ágil |
