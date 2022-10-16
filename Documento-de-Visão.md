@@ -56,10 +56,10 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 
 | **Papel** | **Responsabilidades** |
 | --- | --- |
-| Cliente | - Fornecer Feedback sobre o sistema- Fornecer informações sobre o processo de negócio em questão- Aprovar ou Não o sistema |
-| Product Owner | - Definir o escopo do sistema;- Representar o cliente no desenvolvimento do projeto- Gerencia o Backlog do Produto e priorização- Participar em conjunto com o time ágil para definição sprint a sprint do que será feito |
-| Time Ágil | - Especificar requerimentos do sistema- Especificar protótipos de tela do sistema- Implementar os requisitos e protótipos de tela do sistema |
-| Scrum Master | - Guiar o time ágil- Remover impedimentos ao longo do processo de Desenvolvimento- Fornecer Status ao Longo do processo de desenvolvimento sobre o projeto |
+| Cliente | Fornecer Feedback sobre o sistema; Fornecer informações sobre o processo de negócio em questão; Aprovar ou Não o sistema |
+| Product Owner | Definir o escopo do sistema; Representar o cliente no desenvolvimento do projeto- Gerencia o Backlog do Produto e priorização; Participar em conjunto com o time ágil para definição sprint a sprint do que será feito |
+| Time Ágil | Especificar requerimentos do sistema; Especificar protótipos de tela do sistema; Implementar os requisitos e protótipos de tela do sistema |
+| Scrum Master | Guiar o time ágil; Remover impedimentos ao longo do processo de Desenvolvimento; Fornecer Status ao Longo do processo de desenvolvimento sobre o projeto |
 
 ### **Relação dos Stakeholders**
 
