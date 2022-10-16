@@ -8,21 +8,21 @@
 | --- | --- | --- | --- |
 | 15/10/2022 | 1 | Criação da Primeira Versão do Doc. | Thiago Guimarães |
 
-- **INTRODUÇÃO**
+## **INTRODUÇÃO**
 
-- **Objetivo**
+### **Objetivo**
 
 _O objetivo deste projeto é desenvolver um software que seja capaz de auxiliar nos processos de negócio existentes dentro de um escritório que realiza perícias para o governo do Estado e as diferentes movimentações que ocorrem em cima desses processos jurídicos que envolvem as perícias._
 
-- **Escopo**
+### **Escopo**
 
 _Este projeto irá automatizar apenas a parte de controle e acompanhamento desses processos judiciais._
 
-- **Fora do Escopo**
+### **Fora do Escopo**
 
 _Está fora do escopo do projeto automatizar etapas que seriam mais tecnologicamente robustas, como por exemplo uma otimização de rotas, pessoas e tempo na etapa de agendamento das visitas presenciais._
 
-- **Definições, Acrônimos, e Abreviações**
+### **Definições, Acrônimos, e Abreviações**
 
 _ **Laudista** _ _é quem realiza a visita para a perícia e gera um laudo em cima disso._
 
@@ -32,8 +32,8 @@ _ **ADM do Perito** _ _é a pessoa que realiza justamente esse controle de proce
 
 _ **Processo Judicial** _ _é o processo em si que será entidade principal para execução das atividades do processo de negócio em questão - não confundir com um processo de negócio._
 
-- **CONTEXTO DO NEGÓCIO**
-- **Relato do Problema**
+## **CONTEXTO DO NEGÓCIO**
+### **Relato do Problema**
 
 O problema consiste em uma grande necessidade de uma série de processos manuais, principalmente no consumos de sistemas externos para a população de uma planilha além de ter que delegar tais processos de forma manual, ou seja, passando de planilha em planilha o processo jurído em questão.
 
@@ -41,11 +41,11 @@ Numa primeira versão, é esperado que com a planilha central de controle, o sis
 
 Num segundo momento, é esperado que a própria planilha de controle inicial seja substituída pelo software, ou seja, o ADM apenas tenha que checar uma tela com as atualizações geradas pelas plataformas jurídicas.
 
-- **Processo de Negócio**
+### **Processo de Negócio**
 
 O processo de negócio consiste no recebimento de processos jurídicos em que são necessárias perícias e a realização de tais perícias e uma posterior validação dos laudos dessas períciais junto do tribunal. O fluxo principal consiste em: **recebimento de um novo processo judicial --\> a realização do pagamento desse processo judicial --\> o processo de perícia desse processo judicial --\> geração do laudo --\> protocolação do laudo para o tribunal**
 
-- **Riscos Identificados**
+### **Riscos Identificados**
 
 A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar que a relação de riscos do projeto deve ser revisitada durante todas as etapas do mesmo.
 
@@ -53,8 +53,8 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 | --- | --- | --- | --- |
 | Não adesão por parte dos envolvidos no processo de negócio | Melhoria de Interface e estímulo maior para a utilização do software | média | médio |
 
-- **STAKEHOLDERS DO PROJETO**
-- **Papéis e Responsabilidades**
+## **STAKEHOLDERS DO PROJETO**
+### **Papéis e Responsabilidades**
 
 | **Papel** | **Responsabilidades** |
 | --- | --- |
@@ -63,7 +63,7 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 | Time Ágil | - Especificar requerimentos do sistema- Especificar protótipos de tela do sistema- Implementar os requisitos e protótipos de tela do sistema |
 | Scrum Master | - Guiar o time ágil- Remover impedimentos ao longo do processo de Desenvolvimento- Fornecer Status ao Longo do processo de desenvolvimento sobre o projeto |
 
-- **Relação dos Stakeholders**
+### **Relação dos Stakeholders**
 
 | --- | --- |
 | **Nome do Profissional** | **Papel** |
@@ -72,7 +72,7 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 | Guilherme Bergman | Time Ágil |
 | Priscilla Mendonça (externo a UFRJ) | Cliente |
 
-- **CARACTERÍSTICAS DO PRODUTO**
+## **CARACTERÍSTICAS DO PRODUTO**
 
 **Controle / Central do ADM**
 
@@ -88,21 +88,21 @@ A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar 
 - **Listagem de processos** : O laudista precisa saber quais processos jurídicos estão sobre sua jurisdição e qual o seu estado (pode ser um processo que voltou por causa de um laudo ruim)
 - **Input de laudo** : O laudista precisa ser capaz de fazer upload do laudo de um respectivo processo
 
-**\<Controle / Central do Perito**
+**Controle / Central do Perito**
 
 - **Listagem de processos** : O perito precisa saber quais processos jurídicos estão esperando validação para validá-los e passá-los para protocolização.
 - **Validar Laudo:** O perito precisa marcar que o laudo está validado.
 
-**RESTRIÇÕES**
+## **RESTRIÇÕES**
 
-- **Linguagens de Programação**
+### **Linguagens de Programação**
 
 A linguagem de programação utilizada será o JAVA e o sistema deverá rodar nos principais navegadores do mercado.
 
-- **Padrões de Desenvolvimento**
+### **Padrões de Desenvolvimento**
 
 A aplicação será desenvolvida de acordo com a arquitetura da plataforma AgileKIP.
 
-- **Requisitos Não Funcionais**
+### **Requisitos Não Funcionais**
 
 Como tratam-se de dados jurídicos, é preciso que o sistema armazene os dados em um local de alta segurança para que tais dados jurídicos não sejam roubados facilmente.
