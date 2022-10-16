@@ -1,6 +1,4 @@
-# \<ACPP\> Automatização do Controle de Processos de Perícia
-
-# **Documento de Visão**
+# **Documento de Visão** - <ACPP\> Automatização do Controle de Processos de Perícia
 
 **Histórico de Revisões**
 
