@@ -1,5 +1,3 @@
-# Lições Aprendidas
-
 Reuniao aconteceu em 17/12/2022.
 
 Responsavel: Thiago Guimaraes.
